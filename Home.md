@@ -19,6 +19,9 @@ In Trelloh, users will be able to:
 | session_token | string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+- has_many boards
+- has_many cards
+- has_many comments
 
 ### boards
 | column | type | details
@@ -29,6 +32,10 @@ In Trelloh, users will be able to:
 | collaborator_ids(?) | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+- belongs_to user
+- has_many lists
+- has_many cards through lists
+- has_many comments through cards
 
 ### lists
 | column | type | details
@@ -37,6 +44,9 @@ In Trelloh, users will be able to:
 | board_id |integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+- belongs_to board
+- has_many cards
+- has_many comments through cards
 
 ### cards
 | column | type | details
@@ -48,6 +58,9 @@ In Trelloh, users will be able to:
 | due_date | datetime | optional |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+- belongs_to user
+- has_one list
+- has_many comments
 
 ### comments
 | column | type | details
@@ -57,5 +70,7 @@ In Trelloh, users will be able to:
 | body | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+- belongs_to user
+- has_one card
 
 
