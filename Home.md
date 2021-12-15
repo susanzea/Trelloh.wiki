@@ -11,7 +11,21 @@ In Trelloh, users will be able to:
 ### USERS
 | column | type | details
 | ----------- | ----------- | ----------- |
-|  |  |   |
+|  |  |  |
 
+
+| column | type | details
+| ----------- | ----------- | ----------- |
+|  |  |  |
+
+
+| column | type | details
+| ----------- | ----------- | ----------- |
+|  |  |  |
+
+
+| column | type | details
+| ----------- | ----------- | ----------- |
+|  |  |  |
 
 
