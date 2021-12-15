@@ -59,7 +59,7 @@ In Trelloh, users will be able to:
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - belongs_to user
-- has_one list
+- belongs_to list
 - has_many comments
 
 ### comments
@@ -71,6 +71,5 @@ In Trelloh, users will be able to:
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - belongs_to user
-- has_one card
-
+- belongs_to card
 
