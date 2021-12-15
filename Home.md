@@ -8,22 +8,30 @@ In Trelloh, users will be able to:
 
 
 ## :small_blue_diamond:Database Schema:small_blue_diamond:
-### USERS
+### users
+| column | type | details
+| ----------- | ----------- | ----------- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+### boards
 | column | type | details
 | ----------- | ----------- | ----------- |
 |  |  |  |
 
-
+### lists
 | column | type | details
 | ----------- | ----------- | ----------- |
 |  |  |  |
 
-
+### cards
 | column | type | details
 | ----------- | ----------- | ----------- |
 |  |  |  |
 
-
+### comments
 | column | type | details
 | ----------- | ----------- | ----------- |
 |  |  |  |
