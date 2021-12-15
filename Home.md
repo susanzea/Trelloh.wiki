@@ -77,9 +77,24 @@ In Trelloh, users will be able to:
 ## :small_blue_diamond:Sample State:small_blue_diamond:
 ```js
 {
-entities: {
-
-
-}
+   entities: {
+      comments: {
+         1: {
+            id: 1
+            card_id: 2
+            body: "What do you all think of this layout?"
+         },
+         2: {
+            id: 2
+            card_id: 3
+            body: "I think I'll need an extension on this."
+         },
+         3: {
+            id: 3
+            card_id: 3
+            body: "This is a great idea!"
+         },
+      }
+   }
 }
 ```
