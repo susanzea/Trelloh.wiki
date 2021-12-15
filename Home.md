@@ -8,9 +8,10 @@ In Trelloh, users will be able to:
 
 
 ## :small_blue_diamond:Database Schema:small_blue_diamond:
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
+### USERS
+| column | type | details
+| ----------- | ----------- | ----------- |
+|  |  |   |
 
 
 
