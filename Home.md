@@ -24,44 +24,38 @@ In Trelloh, users will be able to:
 | column | type | details
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| created_at |  |  |
-| updated_at |  |  |
+| title | string | not null |
+| creator_id | integer | not null, indexed, foreign key |
+| collaborator_ids(?) | integer | not null, indexed, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### lists
 | column | type | details
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| created_at |  |  |
-| updated_at |  |  |
+| board_id |integer | not null, foreign key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### cards
 | column | type | details
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| created_at |  |  |
-| updated_at |  |  |
+| list_id | integer | not null, foreign key |
+| title | string | not null |
+| description | string | optional|
+| due_date | datetime | optional |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 ### comments
 | column | type | details
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| created_at |  |  |
-| updated_at |  |  |
+| card_id | integer | not null, foreign key |
+| body | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
 
