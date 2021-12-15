@@ -10,16 +10,26 @@ Trelloh is a clone of Trello that allows users to create and share organizationa
 - once user clicks on Login, they'll have the option to login in as themselves or the demo
 - error messages will appear if user logs in with invalid creds
 
-### 3. Boards
-- logged in 
+### 3. Boards (3 days)
+- logged in users will be brought to a page with icons of their boards
+- they will also see a button to create a new board. If they click it, a modal will pop up requesting a name.
+- mini bonus feature: users can set a background image for their board
+-bonus feature: users can make a copy of a board template.
 
-### 4. Lists & Cards
+### 4. Lists & Cards (2 days)
+- users can add a list to a board
+- users can edit the name of a list
+- users can add cards to a list
+- users can drag cards between lists
 
-### 5. Share Boards
+### 5. Share Boards (1 day)
+- multiple people can contribute to a board
 
-### 6. Post Comments & Due Dates
+### 6. Post Comments & Due Dates (2 days)
+- users can add text comments to boards and/or set a due date
+- due date can be set using a clickable pop up calendar
 
-### 7. Send invite links
+### 7. BONUS Send invite links
 
 
 ## :small_blue_diamond:Database Schema:small_blue_diamond:
