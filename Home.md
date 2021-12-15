@@ -1,4 +1,4 @@
-## :small_blue_diamond:MVP List:small_blue_diamond:### 
+## :small_blue_diamond:MVP List:small_blue_diamond:
 In Trelloh, users will be able to:
 * Create boards
 * Create lists & sards
