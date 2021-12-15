@@ -11,29 +11,45 @@ In Trelloh, users will be able to:
 ### users
 | column | type | details
 | ----------- | ----------- | ----------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| id |  |  |
+| username |  |  |
+| email |  |  |
+| full name |  |  |
+| password_digest |  |  |
+| session_token |  |  |
+| created_at |  |  |
+| updated_at |  |  |
 
 ### boards
 | column | type | details
 | ----------- | ----------- | ----------- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 
 ### lists
 | column | type | details
 | ----------- | ----------- | ----------- |
 |  |  |  |
+|  |  |  |
+|  |  |  |
 
 ### cards
 | column | type | details
 | ----------- | ----------- | ----------- |
 |  |  |  |
+|  |  |  |
+|  |  |  |
 
 ### comments
 | column | type | details
 | ----------- | ----------- | ----------- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 |  |  |  |
 
 
