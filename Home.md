@@ -1,5 +1,9 @@
 ## :small_blue_diamond:MVP List:small_blue_diamond:
-In Trelloh, users will be able to:
+Trelloh is a clone of Trello that allows users to create and share organizational boards. A boards will consist of 1+ lists. Each list will contain 0+ cards. Each card can have comments and/or a due date.
+
+
+
+
 * Create boards
 * Create lists & sards
 * Share Boards
@@ -178,7 +182,21 @@ In Trelloh, users will be able to:
 ### frontend routes
 - `/`
    - `splash page`
-
-
-### components
-
+- `/login`
+   - `SessionForm`
+- `/signup`
+   -'CreateUserForm'
+- `/boards`
+   - `UsersBoardsIndex`
+- `/board/new`
+   - `BoardForm`
+- `/boards/:board_id`
+   - `BoardShow`
+- '/boards/cards/:card_id'
+   - `CardShow`
+- `/boards/cards/new`
+   - `CardForm` 
+- '/boards/cards/comments'
+   - `CommentsIndex(that belong to card)`
+- `/boards/cards/comments/new`
+   - `CommentForm` 
