@@ -75,7 +75,7 @@ In Trelloh, users will be able to:
 
 
 ## :small_blue_diamond:Sample State:small_blue_diamond:
-```
+```js
 {
 entities: {
 
