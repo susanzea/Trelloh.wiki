@@ -49,7 +49,7 @@ Trelloh is a clone of Trello that allows users to create and share organizationa
 - has_many comments
 
 ### boards
-| **column** | **type** | **details** |
+| column | type | details
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
 | title | string | not null |
