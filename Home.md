@@ -41,6 +41,7 @@ In Trelloh, users will be able to:
 | column | type | details
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
+| title | string | not null |
 | board_id |integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -79,8 +80,8 @@ In Trelloh, users will be able to:
 {
    entities: {
       users: {
-         1: {
-            id: 1
+         37: {
+            id: 37,
             username: 'pestopriestess',
             email: 'chelsea@chelsea.com',
             full_name: 'Chelsea Smith',
@@ -89,8 +90,8 @@ In Trelloh, users will be able to:
             created_at: 01/01/2020 12:32:46,
             updated_at: 05/17/2021 03:46:01
          },
-         2: {
-            id: 2,
+         1110: {
+            id: 1110,
             username: 'nutellapastor',
             email: 'AndresG@brown.edu',
             full_name: 'Andres Guggenheim',
@@ -102,37 +103,71 @@ In Trelloh, users will be able to:
       },
       boards: {
          1: {
-            id: 1
-            title: grocery shop,
-            creator_id: 1,
+            id: 1,
+            title: grocery shopping,
+            creator_id: 37,
             collaborator_ids: 2,
             created_at: 02/17/2018 11:11:11,
             updated_at: 09/22/2021 10:18:50
          },
          2: {
             id: 2,
-            title: pick up meds,
-            creator_id: 2,
+            title: errands,
+            creator_id: 1110,
             collaborator_ids: null, 
             created_at: 03/27/2021 06:41:28,
             updated_at: 03/29/2021 11:20:59
+         },
+      },
+      lists: {
+         1: {
+            id: 1,
+            title: "produce",
+            board_id: 1,
+            created_at: 05/09/2021 08:15:18,
+            updated_at: 03/29/2021 19:20:59
+         },
+         2: {
+            id: 2,
+            title: "aspirin",
+            board_id: 2,
+            created_at: 12/19/2021 09:15:18,
+            updated_at: 015/29/2021 01:00:32
+         },
+      },
+      cards: {
+         1: {
+            id: 1,
+            title: "bananas",
+            list_id: 1,
+            due_date: null,
+            created_at: 03/27/2021 06:41:28,
+            updated_at: 03/29/2021 11:20:59
+         },
+         2: {
+            id: 1,
+            title: "pick up medicine",
+            list_id: 2,
+            due_date: null,
+            created_at: 08/13/2021 18:21:48,
+            updated_at: 08/13/2021 21:10:20
          },
       },
       comments: {
          1: {
             id: 1,
             card_id: 2,
-            body: "What do you all think of this layout?"
+            body: "get organic"
          },
          2: {
-            id: 2
-            card_id: 3
-            body: "I think I'll need an extension on this."
+            id: 2,
+            card_id: 3,
+            body: "no, they're too expensive."
          },
          3: {
-            id: 3
-            card_id: 3
-            body: "This is a great idea!"
+            id: 3,
+            card_id: 3,
+            body: "get Tylenol too!"
          },
       }
    }
