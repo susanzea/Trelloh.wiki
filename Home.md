@@ -162,13 +162,13 @@ In Trelloh, users will be able to:
          2: {
             id: 2,
             card_id: 3,
-            body: 'no, they're too expensive.'
+            body: 'no, they/'re too expensive.'
          },
          3: {
             id: 3,
             card_id: 3,
-            body: 'get Tylenol too!'
-         },
+            body: 'get Tylenol too'
+         }
       }
    }
 }
