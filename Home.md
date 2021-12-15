@@ -16,7 +16,7 @@ Trelloh is a clone of Trello that allows users to create and share organizationa
 - mini bonus feature: users can set a background image for their board
 -bonus feature: users can make a copy of a board template.
 
-### 4. Lists & Cards (2 days)
+### 4. Lists & Cards (3 days)
 - users can add a list to a board
 - users can edit the name of a list
 - users can add cards to a list
