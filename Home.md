@@ -81,47 +81,47 @@ In Trelloh, users will be able to:
       users: {
          1: {
             id: 1
-            username: 'pestopriestess'
-            email: 'chelsea@chelsea.com'
-            full_name: 'Chelsea Smith'
-            password_digest: 'kdjhfkjsdv'
-            session_token: 'ksjfksdfjhsdj'
-            created_at: 01/01/2020 12:32:46
+            username: 'pestopriestess',
+            email: 'chelsea@chelsea.com',
+            full_name: 'Chelsea Smith',
+            password_digest: 'kdjhfkjsdv',
+            session_token: 'ksjfksdfjhsdj',
+            created_at: 01/01/2020 12:32:46,
             updated_at: 05/17/2021 03:46:01
          },
          2: {
-            id: 2
-            username: 'nutellapastor'
-            email: 'AndresG@brown.edu'
-            full_name: 'Andres Guggenheim'
-            password_digest: 'fkdjvnfiun'
-            session_token: 'dkjnfkjvnkdjkjo'
-            created_at: 08/23/1999 10:58:00
+            id: 2,
+            username: 'nutellapastor',
+            email: 'AndresG@brown.edu',
+            full_name: 'Andres Guggenheim',
+            password_digest: 'fkdjvnfiun',
+            session_token: 'dkjnfkjvnkdjkjo',
+            created_at: 08/23/1999 10:58:00,
             updated_at: 09/17/2020 09:27:56
          }
       },
       boards: {
          1: {
             id: 1
-            title: grocery shop
-            creator_id: 1
-            collaborator_ids: 2
-            created_at: 02/17/2018 11:11:11
+            title: grocery shop,
+            creator_id: 1,
+            collaborator_ids: 2,
+            created_at: 02/17/2018 11:11:11,
             updated_at: 09/22/2021 10:18:50
          },
          2: {
-            id: 2
-            title: pick up meds
-            creator_id: 2
-            collaborator_ids: 
-            created_at: 03/27/2021 06:41:28
+            id: 2,
+            title: pick up meds,
+            creator_id: 2,
+            collaborator_ids: null, 
+            created_at: 03/27/2021 06:41:28,
             updated_at: 03/29/2021 11:20:59
          },
       },
       comments: {
          1: {
-            id: 1
-            card_id: 2
+            id: 1,
+            card_id: 2,
             body: "What do you all think of this layout?"
          },
          2: {
