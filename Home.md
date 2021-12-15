@@ -104,7 +104,7 @@ In Trelloh, users will be able to:
       boards: {
          1: {
             id: 1,
-            title: grocery shopping,
+            title: "grocery shopping",
             creator_id: 37,
             collaborator_ids: 2,
             created_at: 02/17/2018 11:11:11,
@@ -112,7 +112,7 @@ In Trelloh, users will be able to:
          },
          2: {
             id: 2,
-            title: errands,
+            title: 'errands',
             creator_id: 1110,
             collaborator_ids: null, 
             created_at: 03/27/2021 06:41:28,
@@ -122,14 +122,14 @@ In Trelloh, users will be able to:
       lists: {
          1: {
             id: 1,
-            title: "produce",
+            title: 'produce',
             board_id: 1,
             created_at: 05/09/2021 08:15:18,
             updated_at: 03/29/2021 19:20:59
          },
          2: {
             id: 2,
-            title: "aspirin",
+            title: 'aspirin',
             board_id: 2,
             created_at: 12/19/2021 09:15:18,
             updated_at: 015/29/2021 01:00:32
@@ -138,7 +138,7 @@ In Trelloh, users will be able to:
       cards: {
          1: {
             id: 1,
-            title: "bananas",
+            title: 'bananas',
             list_id: 1,
             due_date: null,
             created_at: 03/27/2021 06:41:28,
@@ -146,7 +146,7 @@ In Trelloh, users will be able to:
          },
          2: {
             id: 1,
-            title: "pick up medicine",
+            title: 'pick up medicine',
             list_id: 2,
             due_date: null,
             created_at: 08/13/2021 18:21:48,
@@ -157,17 +157,17 @@ In Trelloh, users will be able to:
          1: {
             id: 1,
             card_id: 2,
-            body: "get organic"
+            body: 'get organic'
          },
          2: {
             id: 2,
             card_id: 3,
-            body: "no, they're too expensive."
+            body: 'no, they're too expensive.'
          },
          3: {
             id: 3,
             card_id: 3,
-            body: "get Tylenol too!"
+            body: 'get Tylenol too!'
          },
       }
    }
