@@ -1,14 +1,25 @@
 ## :small_blue_diamond:MVP List:small_blue_diamond:
 Trelloh is a clone of Trello that allows users to create and share organizational boards. A boards will consist of 1+ lists. Each list will contain 0+ cards. Each card can have comments and/or a due date.
 
+### 1. Hosting on Heroku (0.5 days)
 
+### 2. Splash/Authentication (2 days)
+- user will be brought to splash page with art and overview of Trelloh
+- once user clicks signup, they can register
+- error messages will appear if user signs up with invalid creds
+- once user clicks on Login, they'll have the option to login in as themselves or the demo
+- error messages will appear if user logs in with invalid creds
 
+### 3. Boards
+- logged in 
 
-* Create boards
-* Create lists & sards
-* Share Boards
-* Post comments and due dates
-* Bonus: Send invite links for their board
+### 4. Lists & Cards
+
+### 5. Share Boards
+
+### 6. Post Comments & Due Dates
+
+### 7. Send invite links
 
 
 ## :small_blue_diamond:Database Schema:small_blue_diamond:
