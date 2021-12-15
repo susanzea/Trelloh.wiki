@@ -162,7 +162,7 @@ In Trelloh, users will be able to:
          2: {
             id: 2,
             card_id: 3,
-            body: 'no, they/'re too expensive.'
+            body: "no, they're too expensive."
          },
          3: {
             id: 3,
@@ -173,3 +173,12 @@ In Trelloh, users will be able to:
    }
 }
 ```
+
+## :small_blue_diamond:Frontend Routes & Components:small_blue_diamond:
+### frontend routes
+- `/`
+   - `splash page`
+
+
+### components
+
