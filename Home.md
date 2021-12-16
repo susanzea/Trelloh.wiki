@@ -3,7 +3,7 @@ Trelloh is a clone of Trello that allows users to create and share organizationa
 
 ### 1. Hosting on Heroku (0.5 days)
 
-### 2. Splash/Authentication (2 days)
+### 2. Splash/User Authentication (2 days)
 - user will be brought to splash page with art and overview of Trelloh
 - once user clicks signup, they can register
 - error messages will appear if user signs up with invalid creds
@@ -21,15 +21,20 @@ Trelloh is a clone of Trello that allows users to create and share organizationa
 - users can edit the name of a list
 - users can add cards to a list
 - users can drag cards between lists
+- users can delete a card
+- users can delete a list (archive if time allows)
 
-### 5. Share Boards (1 day)
-- multiple people can contribute to a board
-
-### 6. Post Comments & Due Dates (2 days)
+### 5. Post Comments & Due Dates (2 days)
 - users can add text comments to boards and/or set a due date
 - due date can be set using a clickable pop up calendar
 
-### 7. BONUS Send invite links
+### 6. Share Boards (1 day)
+- multiple people can contribute to a board
+
+### 7. Production README (0.5 days)
+
+## BONUS FEATURE (if time allows)
+- Send invite links
 
 
 ## :small_blue_diamond:Database Schema:small_blue_diamond:
