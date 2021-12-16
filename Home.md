@@ -1,5 +1,4 @@
 
-## :small_blue_diamond:Sample State:small_blue_diamond:
 ```js
 {
    entities: {
