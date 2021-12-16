@@ -58,6 +58,7 @@ Trelloh is a clone of Trello that allows users to create and share organizationa
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 - belongs_to user
+-has many collaborators through collaborator_id source users
 - has_many lists
 - has_many cards through lists
 - has_many comments through cards
@@ -78,6 +79,7 @@ Trelloh is a clone of Trello that allows users to create and share organizationa
 | column | type | details
 | ----------- | ----------- | ----------- |
 | id | integer | not null, primary key |
+| creator_id | integer | not null, foreign key
 | list_id | integer | not null, foreign key |
 | title | string | not null |
 | description | string | optional|
