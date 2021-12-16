@@ -1,22 +1,4 @@
 
-
-
-
-### lists
-| column | type | details
-| ----------- | ----------- | ----------- |
-| id | integer | not null, primary key |
-| title | string | not null |
-| board_id |integer | not null, foreign key |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-- belongs_to board
-- has_many cards
-- has_many comments through cards
-
-
-
-
 ## :small_blue_diamond:Sample State:small_blue_diamond:
 ```js
 {
