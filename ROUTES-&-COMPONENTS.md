@@ -1,0 +1,21 @@
+### frontend routes
+- `/`
+   - `splash page`
+- `/login`
+   - `SessionForm`
+- `/signup`
+   -'CreateUserForm'
+- `/boards`
+   - `UsersBoardsIndex`
+- `/board/new`
+   - `BoardForm`
+- `/boards/:board_id`
+   - `BoardShow`
+- '/boards/cards/:card_id'
+   - `CardShow`
+- `/boards/cards/new`
+   - `CardForm` 
+- '/boards/cards/comments'
+   - `CommentsIndex(that belong to card)`
+- `/boards/cards/comments/new`
+   - `CommentForm` 
