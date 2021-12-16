@@ -1,4 +1,3 @@
-## :small_blue_diamond:MVP List:small_blue_diamond:
 Trelloh is a clone of Trello that allows users to create and share organizational boards. A boards will consist of 1+ lists. Each list will contain 0+ cards. Each card can have comments and/or a due date.
 
 ### 1. Hosting on Heroku (0.5 days)
