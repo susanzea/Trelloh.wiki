@@ -5,7 +5,6 @@
 
 ## API Endpoints
 
-#THINGS I'LL NEED FROM BACKEND DB
 ### users
 - `POST /api/users` - sign up a new user, returns current user information (the new user)
 - `PATCH /api/users/:id` - edit a user (only when id is current user)
