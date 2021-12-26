@@ -6,4 +6,4 @@
 
 [BACKEND ROUTES](https://github.com/susanzea/Trelloh/wiki/BACKEND-ROUTES)
 
-[FRONTEND ROUTES] (https://github.com/susanzea/Trelloh/wiki/FRONTEND-ROUTES)
+[FRONTEND ROUTES](https://github.com/susanzea/Trelloh/wiki/FRONTEND-ROUTES)
